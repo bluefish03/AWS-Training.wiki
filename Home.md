@@ -1,4 +1,4 @@
-#6f42c1 Welcome to the AWS-Training wiki!
+# Welcome to the AWS-Training wiki!
 
 ***
 
