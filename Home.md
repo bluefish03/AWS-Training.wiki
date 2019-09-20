@@ -1,5 +1,7 @@
 # Welcome to the AWS-Training wiki!
 
+***
+
 ## AWS Certified Solutions Architect – Associate
 
 ### Module 01 – Welcome to the World of AWS!
