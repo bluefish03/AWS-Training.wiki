@@ -149,27 +149,27 @@ Data Pipeline Essentials
 * Step Functions and Simple Workflow Service
 ### Analytics, IoT, and Streaming
 **Amazon EMR**
-1. MapReduce Essentials
-1. EMR Architecture: Part 1
-1. EMR Architecture: Part 2
-1. EMR Cost and Performance Optimization
+* MapReduce Essentials
+* EMR Architecture: Part 1
+* EMR Architecture: Part 2
+* EMR Cost and Performance Optimization
 **Amazon Kinesis**
-What Is Kinesis?
-Data Firehose
-Data Analytics in Kinesis
+* What Is Kinesis?
+* Data Firehose
+* Data Analytics in Kinesis
 **AWS Redshift**
-Redshift Architecture
+* Redshift Architecture
 Disaster Recovery in Redshift
 **AWS IoT Platform**
-AWS IoT Architecture
+* AWS IoT Architecture
 **Amazon QuickSight**
-QuickSight Basics
+* QuickSight Basics
 **Search and Analytics Engines**
-Elasticsearch
+* Elasticsearch
 ### Deployment and Operations
-AWS CloudWatch
-CloudWatch Logs
-AWS CloudTrail: Part 1
-AWS CloudTrail: Part 2
-Route 53 Logging
-S3 Logging
+* AWS CloudWatch
+* CloudWatch Logs
+* AWS CloudTrail: Part 1
+* AWS CloudTrail: Part 2
+* Route 53 Logging
+* S3 Logging
