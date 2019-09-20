@@ -149,10 +149,10 @@ Data Pipeline Essentials
 * Step Functions and Simple Workflow Service
 ### Analytics, IoT, and Streaming
 **Amazon EMR**
-MapReduce Essentials
-EMR Architecture: Part 1
-EMR Architecture: Part 2
-EMR Cost and Performance Optimization
+1. MapReduce Essentials
+1. EMR Architecture: Part 1
+1. EMR Architecture: Part 2
+1. EMR Cost and Performance Optimization
 **Amazon Kinesis**
 What Is Kinesis?
 Data Firehose
