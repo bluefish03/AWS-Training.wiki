@@ -57,13 +57,22 @@ NA
 ### Module 5 CloudFront
 * CloudFront Core Knowledge
 
-### Module 6 Rational Database Service (RDS)
+### Module 6-A Rational Database Service (RDS)
 * Rational Database Service (RDS) Core Knowledge
 * Hands on – Rational Database Service (RDS) Core Knowledge
 * Lab Session – RDS PostgreSQL Database Server
 * Lab Session – RDS Oracle Database Server
 * Lab Session – RDS Microsoft SQL Server Database Server
 * Lab Session – Migrating from Oracle to Aurora using AWS Data Migration Service
+## Networking in AWS: Virtual Private Clouds (VPCs)
+
+***
+## Security
+
+***
+### Module 6-B Security
+* Account and Service Security
+* Network Security
 
 ### Module 7 DynamoDB
 * DynamoDB Core Knowledge
