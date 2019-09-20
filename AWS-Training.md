@@ -52,7 +52,8 @@ NA
 * Simple Storage Service (S3)
 * Hands on – Simple Storage Service (S3) Core Knowledge 
 * Hands on – S3 Bucket Plocies and ACLs Core Knowledge 
-
+* Containers
+* Serverless
 ### Module 5 CloudFront
 * CloudFront Core Knowledge
 
@@ -116,6 +117,7 @@ NA
 * AWS Application Load Balancers
 * AWS Application Load Balancers
 * Lab Session: Network Load Balancers
+## Scaling and Resilience
 ### Module 25 Auto Scaling
 * Auto Scaling
 ### Module 26 Lab Session – Highly Available and Fault Tolerant Architecture
@@ -131,4 +133,43 @@ NA
 * Data Security
 ### Module 31 Direct Connect
 * Direct Connect Solutions Architect
-
+### AWS Systems Manager
+* Systems Management with AWS Systems Manager
+* Parameter Store
+### AWS Elastic Beanstalk
+* Elastic Beanstalk Architecture
+### Migrations and Hybrid Architectures
+**AWS Data Pipeline**
+Data Pipeline Essentials
+**AWS Migration Services**
+**AWS Snow***
+### Amazon MQ
+* Amazon MQ Essentials
+### Workflow Orchestration
+* Step Functions and Simple Workflow Service
+### Analytics, IoT, and Streaming
+**Amazon EMR**
+MapReduce Essentials
+EMR Architecture: Part 1
+EMR Architecture: Part 2
+EMR Cost and Performance Optimization
+**Amazon Kinesis**
+What Is Kinesis?
+Data Firehose
+Data Analytics in Kinesis
+**AWS Redshift**
+Redshift Architecture
+Disaster Recovery in Redshift
+**AWS IoT Platform**
+AWS IoT Architecture
+**Amazon QuickSight**
+QuickSight Basics
+**Search and Analytics Engines**
+Elasticsearch
+### Deployment and Operations
+AWS CloudWatch
+CloudWatch Logs
+AWS CloudTrail: Part 1
+AWS CloudTrail: Part 2
+Route 53 Logging
+S3 Logging
