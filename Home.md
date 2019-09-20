@@ -1,4 +1,4 @@
-# Welcome to the AWS-Training wiki!
+#6f42c1 Welcome to the AWS-Training wiki!
 
 ***
 
@@ -6,9 +6,6 @@
 
 ### Module 01 – Welcome to the World of AWS!
 * Introduction to AWS
-<div class="text-blue mb-2">
-  .text-blue on white
-</div>
 * Introduction to Storage Services 
 * Introduction to Database Services
 * Introduction to Compute and Networking Services
