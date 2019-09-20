@@ -3,14 +3,14 @@
 ## AWS Certified Solutions Architect – Associate
 
 ### Module 01 – Welcome to the World of AWS!
-Introduction to AWS
-Introduction to Storage Services 
-Introduction to Database Services
-Introduction to Compute and Networking Services
-Introduction to compute and Networking Services
-Introduction to Management, Security, and Analytics Services
-Highly Available & Fault Tolerant NodeJS Server
-AWS Free Tier  
+* Introduction to AWS
+* Introduction to Storage Services 
+* Introduction to Database Services
+* Introduction to Compute and Networking Services
+* Introduction to compute and Networking Services
+* Introduction to Management, Security, and Analytics Services
+* Highly Available & Fault Tolerant NodeJS Server
+* AWS Free Tier  
 Module 2 – Identity and Access Management (IAM)
 Identity and Access Management (IAM)
 Hands on - Identity and Access Management (IAM)
