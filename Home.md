@@ -5,7 +5,7 @@
 ## AWS Certified Solutions Architect – Associate
 
 ### Module 01 – Welcome to the World of AWS!
-* Introduction to AWS
+* + Introduction to AWS
 * Introduction to Storage Services 
 * Introduction to Database Services
 * Introduction to Compute and Networking Services
