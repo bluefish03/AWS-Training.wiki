@@ -1,7 +1,27 @@
 # Welcome to the AWS-Training wiki!
 
 ***
-
+### About the Video Course
+***
+In this course, you will learn about AWS and its different features. It will start by taking you through the AWS command line and show you hands-on how to enter your own commands in it. You will then be taken through the DynamoDB, CloudWatch and Route 53. In the course will teach you on how to back in case of any disaster and to recover it? The course will then teach you about the AWS Elastic Load Balancing and scaling it up followed by lab assembly of the Architecture and using the ElasticCache Redis. It then shows you how to troubleshoot AWS and cloud trail it. Finally, you will learn to monitor your AWS to see its performance.
+***
+### What You Will Learn
+***
+* Overview of AWS management console and services offered
+* Manage users, groups, roles, policies and other IAM services
+* Deploy an EC2 instance into your custom Virtual Private Cloud
+* Create an Amazon Machine Image (AMI)
+* Get familiar with AWS storage options and explore AWS native databases like RDS, DynamoDB, RedShift, and ElastiCache
+* Understand how to use AWS Route 53
+* Get serverless with AWS messaging and application services
+* Design an AWS well-architected framework
+### Assumed Knowledge
+***
+To fully benefit from the coverage included in this course, you will need:
+One Stop course for anybody who has knowledge of AWS and now would interested in scaling it up with different feature. By the end of the course, you will understand the different components and security features to be added in AWS
+### Technical Requirements
+This course has the following software requirements:
+NA
 ## AWS Certified Solutions Architect – Associate
 
 ### Module 01 – Welcome to the World of AWS!
