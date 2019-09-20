@@ -148,10 +148,10 @@ NA
 ### Module 33 AWS Elastic Beanstalk
 * Elastic Beanstalk Architecture
 ### Module 34 Migrations and Hybrid Architectures
-**AWS Data Pipeline**
-Data Pipeline Essentials
-**AWS Migration Services**
-**AWS Snow***
+* AWS Data Pipeline
+* Data Pipeline Essentials
+* AWS Migration Services
+* AWS Snow
 ### Module 35 Amazon MQ
 * Amazon MQ Essentials
 ### Module 36 Workflow Orchestration
