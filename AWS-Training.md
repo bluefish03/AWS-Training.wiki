@@ -1,7 +1,7 @@
 # Welcome to the AWS-Training wiki!
 
 ***
-### About the Video Course
+### About the Course
 ***
 In this course, you will learn about AWS and its different features. It will start by taking you through the AWS command line and show you hands-on how to enter your own commands in it. You will then be taken through the DynamoDB, CloudWatch and Route 53. In the course will teach you on how to back in case of any disaster and to recover it? The course will then teach you about the AWS Elastic Load Balancing and scaling it up followed by lab assembly of the Architecture and using the ElasticCache Redis. It then shows you how to troubleshoot AWS and cloud trail it. Finally, you will learn to monitor your AWS to see its performance.
 ***
