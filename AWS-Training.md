@@ -133,21 +133,21 @@ NA
 * Data Security
 ### Module 31 Direct Connect
 * Direct Connect Solutions Architect
-### AWS Systems Manager
+### Module 32 AWS Systems Manager
 * Systems Management with AWS Systems Manager
 * Parameter Store
-### AWS Elastic Beanstalk
+### Module 33 AWS Elastic Beanstalk
 * Elastic Beanstalk Architecture
-### Migrations and Hybrid Architectures
+### Module 34 Migrations and Hybrid Architectures
 **AWS Data Pipeline**
 Data Pipeline Essentials
 **AWS Migration Services**
 **AWS Snow***
-### Amazon MQ
+### Module 35 Amazon MQ
 * Amazon MQ Essentials
-### Workflow Orchestration
+### Module 36 Workflow Orchestration
 * Step Functions and Simple Workflow Service
-### Analytics, IoT, and Streaming
+### Module 37 Analytics, IoT, and Streaming
 **Amazon EMR**
 * MapReduce Essentials
 * EMR Architecture: Part 1
@@ -166,7 +166,7 @@ Disaster Recovery in Redshift
 * QuickSight Basics
 **Search and Analytics Engines**
 * Elasticsearch
-### Deployment and Operations
+### Module 38 Deployment and Operations
 * AWS CloudWatch
 * CloudWatch Logs
 * AWS CloudTrail: Part 1
