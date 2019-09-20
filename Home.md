@@ -40,7 +40,7 @@
 * Lab Session – RDS Microsoft SQL Server Database Server
 * Lab Session – Migrating from Oracle to Aurora using AWS Data Migration Service
 
-* ### Module 7 DynamoDB
+### Module 7 DynamoDB
 * DynamoDB Core Knowledge
 * Day 08 Virtual Private Cloud (VPC)
 * Virtual Private Cloud (VPC) Core Knowledge 
