@@ -1,9 +1,11 @@
-* ### Programming Language experience
-* ### Linux Administration
-* ### Networking
-* ### Docker
-* ### Storage
-* ### Cloud
-* ### Data Center
-* ### Disaster Recovery
-* ### High Availability
+### Required Software Installed:
+
+* Gitbash for Windows
+* Mobaxterm
+* Atom or SublimeText
+* Cmder
+* Mysql workbanch
+* Mysql Shell
+* Filezila
+
+
