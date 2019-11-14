@@ -1,6 +1,7 @@
+
 # Selenium WebDriver With Java
 
-### Beginner to Advanced Level
+### Beginner to Advanced Level Cost: $2500
 
 ## Module 1 : Selenium Introduction
 
