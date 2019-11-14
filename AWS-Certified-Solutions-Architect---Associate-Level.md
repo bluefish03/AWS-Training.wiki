@@ -1,3 +1,5 @@
+Advanced Level Cost: $3000
+
 # Introduction
 ## Getting Started
 
