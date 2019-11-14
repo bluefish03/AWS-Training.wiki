@@ -1,3 +1,15 @@
+# Details
+
+Welcome to the AWS Cloud Practitioner course.
+
+Are you a business professional, accountant, salesperson, or some other type of non-technical person who works in the tech industry? Have you always wanted to know what cloud computing is, how it works, and what it's used for — without all the technical jargon? If you answered YES, then the AWS Cloud Practitioner course and exam are perfect for you.
+
+As the cloud computing industry continues to grow, understanding its concepts, purpose, and use cases will become an increasingly valuable skill among non-IT individuals and employees. With that in mind, AWS created an exam that covers the very basics of their cloud computing platform and tests you on basic AWS services, benefits, concepts, and use cases — all without having to know detailed technical terms, concepts, and know-how.
+
+For those who want to learn these basics, this course has been designed with two main objectives in mind: (1) prepare you to pass the AWS Certified Cloud Practitioner exam, and (2) learn the foundations of cloud computing and AWS, including its primary services, benefits, and use cases.
+
+This course is NOT designed to teach you how to build and run applications on AWS. 
+
 # Course Introduction
 ## Getting Started
 * Course Introduction
