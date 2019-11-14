@@ -1,3 +1,4 @@
+Beginner Level Cost: $2000
 # Details
 
 Welcome to the AWS Cloud Practitioner course.
