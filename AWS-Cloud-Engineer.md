@@ -1,3 +1,4 @@
+Beginner Level Cost: $2000
 # AWS Cloud Engineer 
 
 # Course Introduction
